@@ -16,6 +16,8 @@ Nasce dalla [diciannovesima partita tra agenti](partita-agenti-19.md), giocata c
 
 **Come è andata:** con il Paese tranquillo la piazza resta ferma (partita 20: nessuna protesta), con l'Economia bassa esplode (partita 21: 9 proteste, 3 governi caduti su 3). Valutato e scartato: *Assistenza* senza +1 consenso, perché un partito interviene per cercare consensi. Se i governi cadono quasi sempre, provare l'*Infiltrazione* a 2 monete.
 
+**Schema del turno**, dopo la prima prova con persone vere (1 gennaio 2027): le regole da ricordare erano troppe, e il calo dei temi a fine turno non è mai stato applicato. Nessuna regola cambiata.
+
 **Il freno:** le condizioni si fermano a Preoccupato. Senza limite, nelle simulazioni le proteste passano da 0,2 a 7,5 a partita e scoppiano da sole. Così restano una scelta dei giocatori.
 
 **Valutato e scartato:** gruppi Preoccupati dopo ogni elezione (con due gruppi l'effetto svanisce in tre turni, con sei è una regola senza legame con il Paese); *Cavalcare* da soli a +2 (nelle simulazioni non cambia quasi nulla).

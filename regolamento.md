@@ -39,6 +39,7 @@ Ogni giocatore guida un partito. Cavalca gli umori del Paese, nasconde i propri 
 - Per ogni giocatore: 8 segnalini Esteri **personali** (2 Cina, 2 Russia, 2 USA, 2 Israele), con dorso uguale. Si tengono nascosti, come le carte in mano.
 - Un segnalino **TV di Stato**, all'inizio di nessuno (sezione 9).
 - Monete: 45 da 1 e 18 da 5.
+- Lo **schema del turno** (`schema-turno.pdf`): due pagine da tenere al centro del tavolo, una per il turno e una per le elezioni. Una moneta segna a che passo si è delle Conseguenze, così non se ne salta nessuno.
 - Indicatori: 11 per i tracciati del Paese, 6 per gli umori dei gruppi, 2 per ogni giocatore (Consenso e PV).
 
 ## 3. Il Paese
